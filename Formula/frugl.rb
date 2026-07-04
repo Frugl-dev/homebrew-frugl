@@ -5,12 +5,12 @@ class Frugl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Frugl-dev/Frugl-cli/releases/download/v0.2.1/frugl-v0.2.1-72a13aa-darwin-arm64.tar.gz"
-      sha256 "2f459c1538d77ddd6e5ffe0b4d5a05d135d3089c1d6155b9f5a909125ef47a65"
+      url "https://github.com/Frugl-dev/Frugl-cli/releases/download/v0.2.1/frugl-v0.2.1-0baea0a-darwin-arm64.tar.gz"
+      sha256 "c0368d8915521324aa3a40a2453129e0ad4f2e113e72ca7c07bd2ca0515ad47c"
     end
     on_intel do
-      url "https://github.com/Frugl-dev/Frugl-cli/releases/download/v0.2.1/frugl-v0.2.1-72a13aa-darwin-x64.tar.gz"
-      sha256 "e7f14bb414193d73e97f73ae1a405bbae86cb8650acb9022d00fcc31192017cb"
+      url "https://github.com/Frugl-dev/Frugl-cli/releases/download/v0.2.1/frugl-v0.2.1-0baea0a-darwin-x64.tar.gz"
+      sha256 "5a5510a42b6dfc248c8b900f31887e64d40c73cb8a35ac6b8fb0d2a22e71d86f"
     end
   end
 
